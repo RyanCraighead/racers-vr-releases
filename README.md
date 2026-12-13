@@ -17,7 +17,7 @@ This is an early alpha. Play seated. Fast turns and warp effects may cause disco
 
 ## Release files
 
-For the game, download the signed **.apk** from [Releases](https://github.com/RyanCraighead/racers-vr-releases/releases). The **-legal.zip** contains licences and notices. Use **SHA256SUMS.txt** to verify either download.
+Download the signed **.apk** from [Releases](https://github.com/RyanCraighead/racers-vr-releases/releases). It includes the licences and third-party notices. Use **SHA256SUMS.txt** to verify your download.
 
 GitHub also creates two archives labelled “Source code” from this repository. They contain only the README, setup guide and privacy policy.
 
