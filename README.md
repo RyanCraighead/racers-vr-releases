@@ -15,9 +15,11 @@ If the folder is wrong or incomplete, Play stays disabled. Copy the entire insta
 
 This is an early alpha. Play seated. Fast turns and warp effects may cause discomfort. Check each release's notes for test coverage.
 
-## Source, notices and verification
+## Release files
 
-Each [release](https://github.com/RyanCraighead/racers-vr-releases/releases) includes a signed APK, its complete corresponding **-source.zip** with pinned dependencies and rebuild instructions, **-legal.zip** with licences and notices, and SHA-256 checksums. GitHub's automatic archives contain the files in this distribution repository only. Use the versioned **-source.zip** for the application source.
+For the game, download the signed **.apk** from [Releases](https://github.com/RyanCraighead/racers-vr-releases/releases). The **-legal.zip** contains licences and notices. Use **SHA256SUMS.txt** to verify either download.
+
+GitHub also creates two archives labelled “Source code” from this repository. They contain only the README, setup guide and privacy policy.
 
 The Android package is `com.ryancraighead.questracers`. The signing certificate's SHA-256 fingerprint is `51bfb144ea4f0a121eaf602b96eec87c7c03840a2583382754ff9d5d228972a9`.
 
